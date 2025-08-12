@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS3 & Div Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background: #f0f0f0;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .box {
+      width: 200px;
+      height: 150px;
+      margin: 20px;
+      padding: 15px;
+      background: linear-gradient(to right, #74ebd5, #acb6e5);
+      border: 2px solid #333;
+      box-shadow: 4px 4px 15px rgba(0,0,0,0.3);
+      border-radius: 10px;
+      transition: transform 0.3s, background 0.3s;
+      display: inline-block;
+      vertical-align: top;
+    }
+
+    .box:hover {
+      transform: scale(1.05) rotate(3deg);
+      background: linear-gradient(to right, #ffecd2, #fcb69f);
+    }
+
+    .rounded {
+      border-radius: 50%;
+      text-align: center;
+      line-height: 150px;
+      background-color: #ff7eb3;
+      color: white;
+      font-weight: bold;
+    }
+
+    .border-dashed {
+      border: 3px dashed #444;
+    }
+
+    .text-styled {
+      font-size: 18px;
+      font-style: italic;
+      color: darkblue;
+      text-shadow: 1px 1px 2px gray;
+    }
+  </style>
+</head>
+<body>
+  <h1>Demonstrating &lt;div&gt; Tag with CSS3</h1>
+
+  <div class="box">Basic Styled Div</div>
+  <div class="box border-dashed">Dashed Border</div>
+  <div class="box rounded">Circle</div>
+  <div class="box text-styled">Styled Text</div>
+</body>
+</html>

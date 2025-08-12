@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Water Conservation - CSS Styles</title>
+
+    <!-- Internal CSS -->
+    <style>
+        .internal-para {
+            color: blue;
+            font-size: 18px;
+            background-color: #e0f7fa;
+            padding: 15px;
+            border-radius: 8px;
+            line-height: 1.6;
+        }
+
+        fieldset {
+            margin: 20px;
+            border: 2px solid #aaa;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        legend {
+            font-weight: bold;
+            font-size: 16px;
+        }
+    </style>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 style="text-align:center;">Water Conservation</h1>
+
+    <!-- Inline CSS -->
+    <fieldset>
+        <legend>This paragraph uses Inline CSS</legend>
+        <p style="color: green; font-size: 17px; background-color: #f0fff0; padding: 15px; border-radius: 8px; line-height: 1.6;">
+            Water conservation is essential to ensure the availability of fresh water for future generations.
+            It involves reducing unnecessary water usage and implementing efficient methods to save water in homes,
+            industries, and agriculture. Simple habits like fixing leaks, using water-efficient appliances,
+            and harvesting rainwater can collectively have a significant impact.
+        </p>
+    </fieldset>
+
+    <!-- Internal CSS -->
+    <fieldset>
+        <legend>This paragraph uses Internal CSS</legend>
+        <p class="internal-para">
+            Conserving water helps to maintain the balance of our ecosystems and supports biodiversity.
+            Wetlands, rivers, and lakes thrive when water is used responsibly. Additionally, water conservation
+            reduces the energy required for water pumping, delivery, and treatment, thus lowering greenhouse gas emissions.
+        </p>
+    </fieldset>
+
+    <!-- External CSS -->
+    <fieldset>
+        <legend>This paragraph uses External CSS</legend>
+        <p class="external-para">
+            In urban areas, smart irrigation, rooftop rainwater harvesting, and recycling wastewater are some
+            of the innovative ways to conserve water. Educating communities and involving people in conservation
+            efforts is key to building a sustainable future. Remember, every drop matters.
+        </p>
+    </fieldset>
+
+</body>
+</html>
